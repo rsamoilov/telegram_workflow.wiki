@@ -3,7 +3,7 @@ Each action has a set of globally accessible objects:
 Object | Description
 -------|------------
 params | Instance of `TelegramWorkflow::Params`.
-client | Instance of `TelegramWorkflow::Client`. Can be [customized](README.md#client-customization).
+client | Instance of `TelegramWorkflow::Client`. Can be [customized](Customization#client).
 session | Persistent store to keep session data. Instance of `Hash`.
 flash | A temporary store to keep some data between different steps. Instance of `Hash`.
 
