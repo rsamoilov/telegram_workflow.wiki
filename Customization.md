@@ -18,7 +18,7 @@ TelegramWorkflow.configure do |config|
 end
 ```
 
-It accepts any object that responds to `read(key)` and `write(key, value)` methods. Refer to default [InMemoryStore](lib/telegram_workflow/stores/in_memory.rb) class definition.
+It accepts any object that responds to `read(key)` and `write(key, value)` methods. Refer to default [InMemoryStore](https://github.com/rsamoilov/telegram_workflow/blob/master/lib/telegram_workflow/stores/in_memory.rb) class definition.
 
 ### Client
 Use this customization to abstract your action's code from the Telegram API implementation details.
