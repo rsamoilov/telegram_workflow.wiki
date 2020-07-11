@@ -12,7 +12,7 @@ Method | Default | Description
 -------|---------|------------
 api_token | | This is the token you get from the `@botfather` to access the Telegram API.
 start_action | | This is an entry-point action, which is called every time `/start` or `/startgroup` command is sent to the chat.  You cannnot redirect to this action or call it manually. Use it to set the things up, e.g. create a user record or store current user's id in the session.
-session_store | `Rails.cache` | This is the session store. Default implementation stores session in memory, which means it will be reset after server shutdown. Can be [customized](../Customization#session-store). Use `TelegramWorkflow::Stores::File` for persistent file store.
-logger | `Rails.logger` | Logger object. Can be [customized](../Customization#logger).
-client | `TelegramWorkflow::Client` | The object which implements Telegram API. Can be [customized](../Customization#client).
+session_store | `Rails.cache` | This is the session store. Default implementation stores session in memory, which means it will be reset after server shutdown. Can be [customized](Customization#session-store). Use `TelegramWorkflow::Stores::File` for persistent file store.
+logger | `Rails.logger` | Logger object. Can be [customized](Customization#logger).
+client | `TelegramWorkflow::Client` | The object which implements Telegram API. Can be [customized](Customization#client).
 webhook_url | nil | The webhook url. Set it only if you are using webhooks for getting updates. TelegramWorkflow will create a webhook subscription automatically.
