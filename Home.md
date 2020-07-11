@@ -1,1 +1,7 @@
-Welcome to the telegram_workflow wiki!
+* [Public  API](Public-API)
+* [Configuration](Configuration)
+* [Getting updates](Getting-updates)
+* [Customization](Customization)
+* [Shared step](Shared-step)
+* [Uploading a file](Uploading-a-file)
+* [Testing](Testing)
