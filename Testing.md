@@ -1,5 +1,3 @@
-## Testing
-
 Require `telegram_workflow/rspec` to access testing helpers. Store then your tests under `spec/telegram_actions` or tag them with `type: :telegram_action`.
 
 Testing utility provides `send_message` helper to emulate messages sent into the chat.
