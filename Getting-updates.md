@@ -1,5 +1,3 @@
-## Updates
-
 The gem implements both methods of getting updates from the Telegram API.
 
 ### Webhooks
