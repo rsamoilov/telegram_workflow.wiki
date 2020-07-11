@@ -7,8 +7,6 @@ client | Instance of `TelegramWorkflow::Client`. Can be [customized](Customizati
 session | Persistent store to keep session data. Instance of `Hash`.
 flash | A temporary store to keep some data between different steps. Instance of `Hash`.
 
-## Public API
-
 ### params
 
 The `params` object encapsulates the logic to parse Telegram params.
