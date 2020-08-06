@@ -12,3 +12,5 @@ client.send_document document: TelegramWorkflow::InputFile.new(file, filename: "
 ```
 
 `TelegramWorkflow::InputFile` accepts instance of `String`, `StringIO`, `File` or `Pathname` as a file.
+
+Previous: [Shared Step](Shared-Step) Next: [Inline Responses](Inline-Responses)
