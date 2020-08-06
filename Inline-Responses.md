@@ -37,3 +37,5 @@ class MyAction < TelegramWorkflow::Action
   end
 end
 ```
+
+Previous: [Uploading a file](Uploading-a-file) Next: [Testing](Testing)
