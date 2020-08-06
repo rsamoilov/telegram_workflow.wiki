@@ -1,7 +1,9 @@
 You might want to have some logic cut out from the bot's workflow. For example, redirect to an inital action anytime a user sends `/cancel` command.
 This can be done with a `shared` step.
 
-The `shared` step should be available in all your actions. So define a base class for all your actions first:
+All the [global objects](Public-API) can be accessed from the `shared` step.
+
+The step definition should be available in all your actions. So define a base class for all your actions first:
 
 ```ruby
 class BaseAction < TelegramWorkflow::Action
