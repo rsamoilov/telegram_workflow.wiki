@@ -2,6 +2,8 @@
 * [Configuration](Configuration)
 * [Getting updates](Getting-updates)
 * [Customization](Customization)
+* [Params](Params)
 * [Shared step](Shared-step)
 * [Uploading a file](Uploading-a-file)
+* [Inline responses](Inline-responses)
 * [Testing](Testing)
