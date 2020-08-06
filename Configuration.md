@@ -28,3 +28,5 @@ TelegramWorkflow.configure do |config|
   config.webhook_params = { allowed_updates: %w(message edited_message) }
 end
 ```
+
+Previous: [Public API](Public-API) Next: [Getting Updates](Getting-Updates)
