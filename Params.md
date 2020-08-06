@@ -41,3 +41,5 @@ Use `[]` to access raw parameters:
 ```ruby
 params["poll"]["is_anonymous"]
 ```
+
+Previous: [Customization](Customization) Next: [Shared Step](Shared Step)
