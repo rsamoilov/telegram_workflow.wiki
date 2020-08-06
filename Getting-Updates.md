@@ -60,3 +60,5 @@ TelegramWorkflow.updates(timeout: 10).each do |params|
 end
 
 ```
+
+Previous: [Configuration](Configuration) Next: [Customization](Customization)
