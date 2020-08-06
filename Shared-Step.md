@@ -44,3 +44,5 @@ class BaseAction < TelegramWorkflow::Action
   end
 end
 ```
+
+Previous: [Params](Params) Next: [Uploading a file](Uploading-a-file)
