@@ -42,4 +42,4 @@ Use `[]` to access raw parameters:
 params["poll"]["is_anonymous"]
 ```
 
-Previous: [Customization](Customization) Next: [Shared Step](Shared Step)
+Previous: [Customization](Customization) Next: [Shared Step](Shared-Step)
