@@ -73,3 +73,5 @@ end
 ```
 
 You can see that despite the fact that flash is being cleared when redirecting to another action, passing `birthday` value to the `redirect_to` call made it accessible via flash in the action we redirected to.
+
+Next: [Configuration](Configuration)
