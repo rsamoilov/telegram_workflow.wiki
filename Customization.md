@@ -61,3 +61,5 @@ end
 ```
 
 `Client` can be any class that responds to `new(chat_id)` method.
+
+Previous: [Getting Updates](Getting-Updates) Next: [Params](Params)
