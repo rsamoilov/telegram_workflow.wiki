@@ -55,3 +55,5 @@ end
 ```
 
 As you can see, testing utility starts the flow automatically, calling `initial` step on `described_class`.
+
+Previous: [Inline Responses](Inline-Responses)
