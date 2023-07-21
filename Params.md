@@ -18,7 +18,7 @@ params.start? # => returns true if `/start` or `/startgroup` message received
 params.command? # => returns true if the message received is a command
 ```
 
-Fetch the [deep-link payload](https://core.telegram.org/bots#deep-linking):
+Fetch the [deep-link payload](https://core.telegram.org/bots/features#deep-linking):
 
 ```ruby
 params.deep_link_payload
