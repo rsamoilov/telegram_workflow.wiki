@@ -6,6 +6,7 @@ params | Instance of `TelegramWorkflow::Params`.
 client | Instance of `TelegramWorkflow::Client`. Can be [customized](Customization#client).
 session | Persistent store to keep session data. Instance of `Hash`.
 flash | A temporary store to keep some data between different steps. Instance of `Hash`.
+logger | A configured logger object. Use `ActiveSupport::TaggedLogging` to have TelegramWorkflow automatically tag every request.
 
 ### params
 
