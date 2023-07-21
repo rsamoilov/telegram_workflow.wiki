@@ -14,7 +14,7 @@ This allows to customize the place where all the session data is being saved.
 
 ```ruby
 TelegramWorkflow.configure do |config|
-  config.session_store = TelegramWorkflow::Stores::File
+  config.session_store = TelegramWorkflow::Stores::InMemoryStore
 end
 ```
 
